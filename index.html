@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THE VAULT</title>
+
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<main class="container">
+<section id="puzzle-screen">
+
+    <h1>THE VAULT</h1>
+
+    <div class="subtitle">
+        AUTHENTICATION REQUIRED
+    </div>
+
+    <form id="vault-form">
+
+        <div class="puzzle">
+
+            <div class="answer-section" id="section1">
+                <label for="answer1">THE VIDEO</label>
+                <input
+                    id="answer1"
+                    type="text"
+                    placeholder="Enter answer..."
+                    autocomplete="off"
+                    spellcheck="false"
+                >
+            </div>
+
+            <div class="answer-section" id="section2">
+                <label for="answer2">TIME</label>
+                <input
+                    id="answer2"
+                    type="text"
+                    placeholder="Enter answer..."
+                    autocomplete="off"
+                    spellcheck="false"
+                >
+            </div>
+
+            <div class="answer-section" id="section3">
+                <label for="answer3">COOL EQUATIONS</label>
+                <input
+                    id="answer3"
+                    type="text"
+                    placeholder="Enter answer..."
+                    autocomplete="off"
+                    spellcheck="false"
+                >
+            </div>
+
+        </div>
+
+        <button type="submit" id="submit">
+            SUBMIT
+        </button>
+
+    </form>
+
+    <div id="feedback" aria-live="polite"></div>
+
+</section>
+
+<section id="completion">
+
+    <h2>ACCESS GRANTED</h2>
+
+    <div class="video-container">
+
+        <iframe
+            id="final-video"
+            title="The Vault - Final Video"
+            allow="autoplay; encrypted-media; picture-in-picture"
+            allowfullscreen
+        ></iframe>
+
+    </div>
+
+    <a
+        class="video-link"
+        href="https://www.youtube.com/watch?v=TSByg1Y06T8"
+        target="_blank"
+        rel="noopener noreferrer"
+    >
+        OPEN VIDEO ON YOUTUBE
+    </a>
+
+</section>
+</main>
+</body> </html>
